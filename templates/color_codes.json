@@ -1,0 +1,50 @@
+{
+  "Head": {
+    "Front": { "color": "#FF4D4D", "overlay": "#FF8080", "label": "H_F" },
+    "Back": { "color": "#FF9900", "overlay": "#FFB84D", "label": "H_B" },
+    "Left": { "color": "#FFFF33", "overlay": "#FFFF80", "label": "H_L" },
+    "Right": { "color": "#33CC33", "overlay": "#80E680", "label": "H_R" },
+    "Top": { "color": "#3399FF", "overlay": "#80BFFF", "label": "H_T" },
+    "Bottom": { "color": "#9933FF", "overlay": "#B380FF", "label": "H_Bo" }
+  },
+  "Body": {
+    "Front": { "color": "#FF6666", "overlay": "#FF9999", "label": "B_F" },
+    "Back": { "color": "#FFCC66", "overlay": "#FFE699", "label": "B_B" },
+    "Left": { "color": "#99FF66", "overlay": "#CCFF99", "label": "B_L" },
+    "Right": { "color": "#66CCFF", "overlay": "#99E6FF", "label": "B_R" },
+    "Top": { "color": "#00FF99", "overlay": "#4DFFB3", "label": "B_T" },
+    "Bottom": { "color": "#FF3300", "overlay": "#FF704D", "label": "B_Bo" }
+  },
+  "Right Arm": {
+    "Front": { "color": "#FF3399", "overlay": "#FF80BF", "label": "RA_F" },
+    "Back": { "color": "#FFCCFF", "overlay": "#FFE6FF", "label": "RA_B" },
+    "Outside": { "color": "#CC99FF", "overlay": "#E0B3FF", "label": "RA_O" },
+    "Inside": { "color": "#99CCFF", "overlay": "#B3E0FF", "label": "RA_I" },
+    "Top": { "color": "#66FF66", "overlay": "#99FF99", "label": "RA_T" },
+    "Bottom": { "color": "#FF0066", "overlay": "#FF4D99", "label": "RA_Bo" }
+  },
+  "Left Arm": {
+    "Front": { "color": "#FF9966", "overlay": "#FFB380", "label": "LA_F" },
+    "Back": { "color": "#FF6600", "overlay": "#FF944D", "label": "LA_B" },
+    "Outside": { "color": "#FFCC33", "overlay": "#FFDD80", "label": "LA_O" },
+    "Inside": { "color": "#FFFF99", "overlay": "#FFFFCC", "label": "LA_I" },
+    "Top": { "color": "#66FF99", "overlay": "#99FFCC", "label": "LA_T" },
+    "Bottom": { "color": "#CC3300", "overlay": "#E6734D", "label": "LA_Bo" }
+  },
+  "Right Leg": {
+    "Front": { "color": "#009966", "overlay": "#33B38A", "label": "RL_F" },
+    "Back": { "color": "#00CC99", "overlay": "#33E6B3", "label": "RL_B" },
+    "Outside": { "color": "#66FFCC", "overlay": "#99FFE6", "label": "RL_O" },
+    "Inside": { "color": "#33CCCC", "overlay": "#80E6E6", "label": "RL_I" },
+    "Top": { "color": "#006666", "overlay": "#339999", "label": "RL_T" },
+    "Bottom": { "color": "#003333", "overlay": "#336666", "label": "RL_Bo" }
+  },
+  "Left Leg": {
+    "Front": { "color": "#996633", "overlay": "#B3804D", "label": "LL_F" },
+    "Back": { "color": "#CC9966", "overlay": "#E6B380", "label": "LL_B" },
+    "Outside": { "color": "#FFCC99", "overlay": "#FFE0B3", "label": "LL_O" },
+    "Inside": { "color": "#FFFFCC", "overlay": "#FFFFE6", "label": "LL_I" },
+    "Top": { "color": "#663300", "overlay": "#996633", "label": "LL_T" },
+    "Bottom": { "color": "#331A00", "overlay": "#664422", "label": "LL_Bo" }
+  }
+}
