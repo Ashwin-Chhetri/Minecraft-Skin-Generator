@@ -1,0 +1,67 @@
+{
+  "model": "steve",
+  "palette": {
+    "primary": ["#0A0A0A", "#1A1A2E", "#2D2D4B"],
+    "secondary": ["#4A4A4A", "#16213E", "#1F3460"],
+    "accents": ["#00FF87", "#FF073A", "#00D9FF"]
+  },
+  "materials": {
+    "carbon_fiber": {
+      "ramp": ["#080808", "#0A0A0A", "#121212", "#1A1A1A"],
+      "specular_strength": 0.7,
+      "grain": "weave_fine"
+    },
+    "neoprene": {
+      "ramp": ["#101018", "#1A1A2E", "#242442", "#2D2D4B"],
+      "specular_strength": 0.3,
+      "grain": "smooth"
+    },
+    "glowing_plasma": {
+      "ramp": ["#003322", "#00AA66", "#00FF87", "#88FFCC"],
+      "specular_strength": 0.9,
+      "grain": "none"
+    },
+    "polished_chrome": {
+      "ramp": ["#222222", "#444444", "#888888", "#DDDDDD"],
+      "specular_strength": 0.95,
+      "grain": "smooth"
+    },
+    "circuit_glow": {
+      "ramp": ["#001122", "#002244", "#004488", "#00D9FF"],
+      "specular_strength": 0.85,
+      "grain": "none"
+    }
+  },
+  "face": {
+    "eyes": "focused cybernetic lenses with glowing HUD elements",
+    "brows": "slightly furrowed with determined expression",
+    "mouth": "neutral but firm set with subtle cybernetic jawline",
+    "extras": [
+      "onibaba mask with HUD display overlay",
+      "glowing circuit patterns on forehead"
+    ]
+  },
+  "accessories": [
+    "energy katana with holographic sheathe",
+    "cybernetic arm with glowing circuits",
+    "asymmetrical armored plates",
+    "tattered hakama pants",
+    "cybernetic reinforcement joints",
+    "glowing shoulder pauldron",
+    "neural interface ports"
+  ],
+  "symbol": {
+    "location": {
+      "type": "back_shoulder",
+      "palette": "accents",
+      "size": "medium"
+    }
+  },
+  "wow_knobs": {
+    "contrast_boost": 0.8,
+    "saturation_boost": 0.7,
+    "overlay_complexity": 0.9,
+    "face_expressiveness": 0.85
+  },
+  "seed": 2056783941
+}

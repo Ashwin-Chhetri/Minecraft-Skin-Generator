@@ -1,0 +1,116 @@
+{
+  "assignments": [
+    {
+      "part": "head.base.front",
+      "uv_region": { "x": 8, "y": 8, "width": 8, "height": 8 },
+      "ops": [
+        ["gradient", "carbon_fiber", "colors=#080808,#0A0A0A,#121212,#1A1A1A"],
+        ["face_template", "cybernetic"],
+        ["eye_slot", "style=cybernetic_lenses", "glow=#00FF87"],
+        ["brows", "furrowed", "determined"]
+      ]
+    },
+    {
+      "part": "head.overlay.front",
+      "uv_region": { "x": 40, "y": 8, "width": 8, "height": 8 },
+      "ops": [
+        ["onibaba_mask", "HUD_display", "glow=#00D9FF"],
+        ["circuit_patterns", "forehead", "glow=#00FF87"]
+      ]
+    },
+    {
+      "part": "body.base.front",
+      "uv_region": { "x": 20, "y": 20, "width": 8, "height": 12 },
+      "ops": [
+        ["gradient", "neoprene", "colors=#101018,#1A1A2E,#242442,#2D2D4B"],
+        ["bevel", "depth=2"]
+      ]
+    },
+    {
+      "part": "body.overlay.front",
+      "uv_region": { "x": 20, "y": 36, "width": 8, "height": 12 },
+      "ops": [
+        ["asymmetrical_armor_plates", "polished_chrome"],
+        ["neural_interface_ports", "glow=#00D9FF"]
+      ]
+    },
+    {
+      "part": "body.base.back",
+      "uv_region": { "x": 32, "y": 20, "width": 8, "height": 12 },
+      "ops": [
+        ["gradient", "neoprene", "colors=#101018,#1A1A2E,#242442,#2D2D4B"]
+      ]
+    },
+    {
+      "part": "body.overlay.back",
+      "uv_region": { "x": 32, "y": 36, "width": 8, "height": 12 },
+      "ops": [
+        ["symbol", "back_shoulder", "glow=#00FF87", "size=medium"],
+        ["circuit_patterns", "spinal_column", "glow=#00D9FF"]
+      ]
+    },
+    {
+      "part": "arm_r.base",
+      "uv_region": { "x": 44, "y": 20, "width": 4, "height": 12 },
+      "ops": [
+        ["gradient", "carbon_fiber", "colors=#080808,#0A0A0A,#121212,#1A1A1A"]
+      ]
+    },
+    {
+      "part": "arm_r.overlay",
+      "uv_region": { "x": 44, "y": 36, "width": 4, "height": 12 },
+      "ops": [
+        ["cybernetic_arm", "glowing_circuits", "glow=#00FF87"],
+        ["pauldron", "shoulder", "glow=#00D9FF"]
+      ]
+    },
+    {
+      "part": "arm_l.base",
+      "uv_region": { "x": 36, "y": 52, "width": 4, "height": 12 },
+      "ops": [
+        ["gradient", "carbon_fiber", "colors=#080808,#0A0A0A,#121212,#1A1A1A"]
+      ]
+    },
+    {
+      "part": "arm_l.overlay",
+      "uv_region": { "x": 52, "y": 52, "width": 4, "height": 12 },
+      "ops": [
+        ["reinforcement_joints", "polished_chrome"],
+        ["circuit_patterns", "forearm", "glow=#00D9FF"]
+      ]
+    },
+    {
+      "part": "leg_r.base",
+      "uv_region": { "x": 4, "y": 20, "width": 4, "height": 12 },
+      "ops": [
+        ["gradient", "neoprene", "colors=#101018,#1A1A2E,#242442,#2D2D4B"],
+        ["tattered_hakama", "pattern=ripped"]
+      ]
+    },
+    {
+      "part": "leg_r.overlay",
+      "uv_region": { "x": 4, "y": 36, "width": 4, "height": 12 },
+      "ops": [
+        ["cybernetic_reinforcement", "knee_joint", "polished_chrome"],
+        ["straps", "thigh", "material=leather"]
+      ]
+    },
+    {
+      "part": "leg_l.base",
+      "uv_region": { "x": 20, "y": 52, "width": 4, "height": 12 },
+      "ops": [
+        ["gradient", "neoprene", "colors=#101018,#1A1A2E,#242442,#2D2D4B"],
+        ["tattered_hakama", "pattern=ripped"]
+      ]
+    },
+    {
+      "part": "leg_l.overlay",
+      "uv_region": { "x": 4, "y": 52, "width": 4, "height": 12 },
+      "ops": [
+        ["cybernetic_reinforcement", "knee_joint", "polished_chrome"],
+        ["holster_scabbard", "thigh", "holographic_glow=#00FF87"]
+      ]
+    }
+  ],
+  "constraints": { "java_base_opaque": true }
+}

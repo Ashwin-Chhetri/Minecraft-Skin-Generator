@@ -1,0 +1,398 @@
+{
+  "head": {
+    "base": {
+      "front": {
+        "label": "H_F",
+        "coords": [8, 8, 16, 16],
+        "guide_color": "#FF4D4D"
+      },
+      "back": {
+        "label": "H_B",
+        "coords": [24, 8, 32, 16],
+        "guide_color": "#FF9900"
+      },
+      "left": {
+        "label": "H_L",
+        "coords": [0, 8, 8, 16],
+        "guide_color": "#FFFF33"
+      },
+      "right": {
+        "label": "H_R",
+        "coords": [16, 8, 24, 16],
+        "guide_color": "#33CC33"
+      },
+      "top": {
+        "label": "H_T",
+        "coords": [8, 0, 16, 8],
+        "guide_color": "#3399FF"
+      },
+      "bottom": {
+        "label": "H_Bo",
+        "coords": [16, 0, 24, 8],
+        "guide_color": "#9933FF"
+      }
+    },
+    "overlay": {
+      "front": {
+        "label": "H_F_O",
+        "coords": [40, 8, 48, 16],
+        "guide_color": "#FF6666"
+      },
+      "back": {
+        "label": "H_B_O",
+        "coords": [56, 8, 64, 16],
+        "guide_color": "#FFB266"
+      },
+      "left": {
+        "label": "H_L_O",
+        "coords": [32, 8, 40, 16],
+        "guide_color": "#FFFF66"
+      },
+      "right": {
+        "label": "H_R_O",
+        "coords": [48, 8, 56, 16],
+        "guide_color": "#66CC66"
+      },
+      "top": {
+        "label": "H_T_O",
+        "coords": [40, 0, 48, 8],
+        "guide_color": "#66B2FF"
+      },
+      "bottom": {
+        "label": "H_Bo_O",
+        "coords": [48, 0, 56, 8],
+        "guide_color": "#B266FF"
+      }
+    }
+  },
+  "body": {
+    "base": {
+      "front": {
+        "label": "B_F",
+        "coords": [20, 20, 28, 32],
+        "guide_color": "#FFCC00"
+      },
+      "back": {
+        "label": "B_B",
+        "coords": [32, 20, 40, 32],
+        "guide_color": "#FF6600"
+      },
+      "left": {
+        "label": "B_L",
+        "coords": [16, 20, 20, 32],
+        "guide_color": "#FF99CC"
+      },
+      "right": {
+        "label": "B_R",
+        "coords": [28, 20, 32, 32],
+        "guide_color": "#99FFCC"
+      },
+      "top": {
+        "label": "B_T",
+        "coords": [20, 16, 28, 20],
+        "guide_color": "#00CCFF"
+      },
+      "bottom": {
+        "label": "B_Bo",
+        "coords": [28, 16, 36, 20],
+        "guide_color": "#CC99FF"
+      }
+    },
+    "overlay": {
+      "front": {
+        "label": "B_F_O",
+        "coords": [20, 36, 28, 48],
+        "guide_color": "#FFDD33"
+      },
+      "back": {
+        "label": "B_B_O",
+        "coords": [32, 36, 40, 48],
+        "guide_color": "#FF8844"
+      },
+      "left": {
+        "label": "B_L_O",
+        "coords": [16, 36, 20, 48],
+        "guide_color": "#FFB2DD"
+      },
+      "right": {
+        "label": "B_R_O",
+        "coords": [28, 36, 32, 48],
+        "guide_color": "#B2FFDD"
+      },
+      "top": {
+        "label": "B_T_O",
+        "coords": [20, 32, 28, 36],
+        "guide_color": "#33DDFF"
+      },
+      "bottom": {
+        "label": "B_Bo_O",
+        "coords": [28, 32, 36, 36],
+        "guide_color": "#DD99FF"
+      }
+    }
+  },
+  "right_arm": {
+    "base": {
+      "front": {
+        "label": "RA_F",
+        "coords": [44, 20, 48, 32],
+        "guide_color": "#FF4444"
+      },
+      "back": {
+        "label": "RA_B",
+        "coords": [52, 20, 56, 32],
+        "guide_color": "#FF7744"
+      },
+      "left": {
+        "label": "RA_L",
+        "coords": [40, 20, 44, 32],
+        "guide_color": "#FFAA44"
+      },
+      "right": {
+        "label": "RA_R",
+        "coords": [48, 20, 52, 32],
+        "guide_color": "#FFDD44"
+      },
+      "top": {
+        "label": "RA_T",
+        "coords": [44, 16, 48, 20],
+        "guide_color": "#88FF44"
+      },
+      "bottom": {
+        "label": "RA_Bo",
+        "coords": [48, 16, 52, 20],
+        "guide_color": "#44FF44"
+      }
+    },
+    "overlay": {
+      "front": {
+        "label": "RA_F_O",
+        "coords": [44, 36, 48, 48],
+        "guide_color": "#FF6666"
+      },
+      "back": {
+        "label": "RA_B_O",
+        "coords": [52, 36, 56, 48],
+        "guide_color": "#FF9966"
+      },
+      "left": {
+        "label": "RA_L_O",
+        "coords": [40, 36, 44, 48],
+        "guide_color": "#FFCC66"
+      },
+      "right": {
+        "label": "RA_R_O",
+        "coords": [48, 36, 52, 48],
+        "guide_color": "#FFFF66"
+      },
+      "top": {
+        "label": "RA_T_O",
+        "coords": [44, 32, 48, 36],
+        "guide_color": "#99FF66"
+      },
+      "bottom": {
+        "label": "RA_Bo_O",
+        "coords": [48, 32, 52, 36],
+        "guide_color": "#66FF66"
+      }
+    }
+  },
+  "left_arm": {
+    "base": {
+      "front": {
+        "label": "LA_F",
+        "coords": [36, 52, 40, 64],
+        "guide_color": "#66FF99"
+      },
+      "back": {
+        "label": "LA_B",
+        "coords": [44, 52, 48, 64],
+        "guide_color": "#66FFCC"
+      },
+      "left": {
+        "label": "LA_L",
+        "coords": [32, 52, 36, 64],
+        "guide_color": "#66FFFF"
+      },
+      "right": {
+        "label": "LA_R",
+        "coords": [40, 52, 44, 64],
+        "guide_color": "#66CCFF"
+      },
+      "top": {
+        "label": "LA_T",
+        "coords": [36, 48, 40, 52],
+        "guide_color": "#6699FF"
+      },
+      "bottom": {
+        "label": "LA_Bo",
+        "coords": [40, 48, 44, 52],
+        "guide_color": "#6666FF"
+      }
+    },
+    "overlay": {
+      "front": {
+        "label": "LA_F_O",
+        "coords": [52, 52, 56, 64],
+        "guide_color": "#99FF99"
+      },
+      "back": {
+        "label": "LA_B_O",
+        "coords": [60, 52, 64, 64],
+        "guide_color": "#99FFCC"
+      },
+      "left": {
+        "label": "LA_L_O",
+        "coords": [48, 52, 52, 64],
+        "guide_color": "#99FFFF"
+      },
+      "right": {
+        "label": "LA_R_O",
+        "coords": [56, 52, 60, 64],
+        "guide_color": "#99CCFF"
+      },
+      "top": {
+        "label": "LA_T_O",
+        "coords": [52, 48, 56, 52],
+        "guide_color": "#9999FF"
+      },
+      "bottom": {
+        "label": "LA_Bo_O",
+        "coords": [56, 48, 60, 52],
+        "guide_color": "#CC99FF"
+      }
+    }
+  },
+  "right_leg": {
+    "base": {
+      "front": {
+        "label": "RL_F",
+        "coords": [4, 20, 8, 32],
+        "guide_color": "#CCFF66"
+      },
+      "back": {
+        "label": "RL_B",
+        "coords": [12, 20, 16, 32],
+        "guide_color": "#99FF66"
+      },
+      "left": {
+        "label": "RL_L",
+        "coords": [0, 20, 4, 32],
+        "guide_color": "#66FF66"
+      },
+      "right": {
+        "label": "RL_R",
+        "coords": [8, 20, 12, 32],
+        "guide_color": "#33FF66"
+      },
+      "top": {
+        "label": "RL_T",
+        "coords": [4, 16, 8, 20],
+        "guide_color": "#00FF66"
+      },
+      "bottom": {
+        "label": "RL_Bo",
+        "coords": [8, 16, 12, 20],
+        "guide_color": "#00CC66"
+      }
+    },
+    "overlay": {
+      "front": {
+        "label": "RL_F_O",
+        "coords": [4, 36, 8, 48],
+        "guide_color": "#CCFF99"
+      },
+      "back": {
+        "label": "RL_B_O",
+        "coords": [12, 36, 16, 48],
+        "guide_color": "#99FF99"
+      },
+      "left": {
+        "label": "RL_L_O",
+        "coords": [0, 36, 4, 48],
+        "guide_color": "#66FF99"
+      },
+      "right": {
+        "label": "RL_R_O",
+        "coords": [8, 36, 12, 48],
+        "guide_color": "#33FF99"
+      },
+      "top": {
+        "label": "RL_T_O",
+        "coords": [4, 32, 8, 36],
+        "guide_color": "#00FF99"
+      },
+      "bottom": {
+        "label": "RL_Bo_O",
+        "coords": [8, 32, 12, 36],
+        "guide_color": "#00CC99"
+      }
+    }
+  },
+  "left_leg": {
+    "base": {
+      "front": {
+        "label": "LL_F",
+        "coords": [20, 52, 24, 64],
+        "guide_color": "#99FF33"
+      },
+      "back": {
+        "label": "LL_B",
+        "coords": [28, 52, 32, 64],
+        "guide_color": "#99FF66"
+      },
+      "left": {
+        "label": "LL_L",
+        "coords": [16, 52, 20, 64],
+        "guide_color": "#99FF99"
+      },
+      "right": {
+        "label": "LL_R",
+        "coords": [24, 52, 28, 64],
+        "guide_color": "#99FFCC"
+      },
+      "top": {
+        "label": "LL_T",
+        "coords": [20, 48, 24, 52],
+        "guide_color": "#99FFFF"
+      },
+      "bottom": {
+        "label": "LL_Bo",
+        "coords": [24, 48, 28, 52],
+        "guide_color": "#99CCFF"
+      }
+    },
+    "overlay": {
+      "front": {
+        "label": "LL_F_O",
+        "coords": [4, 52, 8, 64],
+        "guide_color": "#99FF33"
+      },
+      "back": {
+        "label": "LL_B_O",
+        "coords": [12, 52, 16, 64],
+        "guide_color": "#99FF66"
+      },
+      "left": {
+        "label": "LL_L_O",
+        "coords": [0, 52, 4, 64],
+        "guide_color": "#99FF99"
+      },
+      "right": {
+        "label": "LL_R_O",
+        "coords": [8, 52, 12, 64],
+        "guide_color": "#99FFCC"
+      },
+      "top": {
+        "label": "LL_T_O",
+        "coords": [4, 48, 8, 52],
+        "guide_color": "#99FFFF"
+      },
+      "bottom": {
+        "label": "LL_Bo_O",
+        "coords": [8, 48, 12, 52],
+        "guide_color": "#99CCFF"
+      }
+    }
+  }
+}

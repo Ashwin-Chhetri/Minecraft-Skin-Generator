@@ -1,0 +1,44 @@
+{
+  "theme": "futuristic space pirate captain",
+  "vibe": ["rebellious", "adventurous", "cunning", "mysterious"],
+  "species": "human",
+  "face_expression": "mischievous smirk",
+  "colors": {
+    "primary": ["#2C3E50", "#34495E"],
+    "secondary": ["#7F8C8D", "#2C2C2C"],
+    "accents": ["#00FFFF", "#E74C3C"]
+  },
+  "layers": {
+    "base_layer": ["black tactical undersuit"],
+    "overlay_layer": [
+      "asymmetrical pirate coat with armored plates",
+      "utility belt with pouches"
+    ],
+    "accessories": [
+      "cybernetic eye patch",
+      "energy cutlass",
+      "floating drone companion"
+    ]
+  },
+  "materials": [
+    "reinforced leather",
+    "polished metal",
+    "neoprene",
+    "glowing energy"
+  ],
+  "special_features": [
+    "glowing cybernetic eye",
+    "holographic tattoo patterns",
+    "energy weapon glow"
+  ],
+  "model_hint": "steve",
+  "cute_scale": 0.3,
+  "wow_emphasis": {
+    "depth": 0.8,
+    "accessories": 0.9,
+    "contrast": 0.7
+  },
+  "symbol": "skull with circuit patterns",
+  "seed_hint": 1987654321,
+  "raw_prompt": "Space Pirate"
+}
